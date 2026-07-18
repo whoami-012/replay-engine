@@ -1,0 +1,18 @@
+.env
+.venv*/
+.agents/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.zip
+nse 2015-2026 data/
+data/raw/*
+data/normalized/*
+data/manifests/*
+data/quarantine/*
+!data/raw/.gitkeep
+!data/normalized/.gitkeep
+!data/manifests/.gitkeep
+!data/quarantine/.gitkeep

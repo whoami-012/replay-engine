@@ -1,0 +1,11 @@
+[replay_engine]
+raw_data_dir = "data/raw"
+normalized_data_dir = "data/normalized"
+manifest_dir = "data/manifests"
+quarantine_dir = "data/quarantine"
+default_timezone = "Asia/Kolkata"
+queue_capacity = 256
+api_host = "127.0.0.1"
+api_port = 8000
+max_concurrent_replays = 16
+max_request_bytes = 1048576
